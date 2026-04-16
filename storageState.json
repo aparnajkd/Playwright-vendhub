@@ -1,0 +1,138 @@
+{
+  "cookies": [
+    {
+      "name": "__clerk_db_jwt",
+      "value": "dvb_3Ai0iNwvk3ReDQEG701fqOYDNNf",
+      "domain": "vendhub.vercel.app",
+      "path": "/",
+      "expires": 1806565634,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__clerk_db_jwt_AS_lkkLL",
+      "value": "dvb_3Ai0iNwvk3ReDQEG701fqOYDNNf",
+      "domain": "vendhub.vercel.app",
+      "path": "/",
+      "expires": 1806565634,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "vercel-experiment-uuid",
+      "value": "kyBNo-2BP05TWwpDM1gij",
+      "domain": "vercel.live",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://vendhub.vercel.app",
+      "_crHasCrossSiteAncestor": true
+    },
+    {
+      "name": "__cf_bm",
+      "value": "9rh7eaBOvWRQ54FiBCEgxHzb3Tz0Y6AYv3DmiQZ1MIw-1775029619-1.0.1.1-YDhDZjbYhTSIjHJa30N1rn1W299mtTk_1mKjHspc22TJ6Fd.rkLNFHa8CcV3NYElbf1.xYQCqnoofOyEEbqb9gXrg1sIE0.FL21FBd1hxH0",
+      "domain": ".amusing-albacore-46.clerk.accounts.dev",
+      "path": "/",
+      "expires": 1775031419.576623,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_cfuvid",
+      "value": "pPAHvmBsViWwzwltMksHZRzicoNT7KDSLc7CeC2239g-1775029619643-0.0.1.1-604800000",
+      "domain": ".amusing-albacore-46.clerk.accounts.dev",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "__client_uat_AS_lkkLL",
+      "value": "1775029628",
+      "domain": ".vendhub.vercel.app",
+      "path": "/",
+      "expires": 1806565635,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "__client_uat",
+      "value": "1775029628",
+      "domain": ".vendhub.vercel.app",
+      "path": "/",
+      "expires": 1806565635,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "clerk_active_context",
+      "value": "sess_3BkOVt7E9KYqXrC2pmuO9u8h1pk:",
+      "domain": "vendhub.vercel.app",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__session",
+      "value": "eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDExMUFBQSIsImtpZCI6Imluc18ycUMzZUV3Skl5bUVEY0M1NzZrNHFzbnN0SzMiLCJ0eXAiOiJKV1QifQ.eyJhenAiOiJodHRwczovL3ZlbmRodWIudmVyY2VsLmFwcCIsImV4cCI6MTc3NTAyOTY5NCwiZnZhIjpbMCwtMV0sImlhdCI6MTc3NTAyOTYzNCwiaXNzIjoiaHR0cHM6Ly9hbXVzaW5nLWFsYmFjb3JlLTQ2LmNsZXJrLmFjY291bnRzLmRldiIsImp0aSI6ImQ3NzQ2NDBlZWU3ZDJiZWRjNThiIiwibmJmIjoxNzc1MDI5NjI0LCJwdWJsaWNfbWV0YWRhdGEiOnsib3JnX2lkIjoiMDkxOGM3NzMtZmU3YS00ZGZkLWFjMDAtOTIxNjFiOTczYTE3Iiwib3JnX3JvbGUiOiJvd25lciIsInJvbGUiOiJvcGVyYXRvciIsInVzZXJfaWQiOiJiNDIyMWVkMC1hZTVhLTRhYjItODcyZS01YzA3MTcwMWIzYjEifSwicm9sZSI6ImF1dGhlbnRpY2F0ZWQiLCJzaWQiOiJzZXNzXzNCa09WdDdFOUtZcVhyQzJwbXVPOXU4aDFwayIsInN0cyI6ImFjdGl2ZSIsInN1YiI6InVzZXJfM0FRZ09YOW8ydkRWRHp4R2RrbHI0U3VzZVc1IiwidXNlcl9tZXRhZGF0YSI6eyJvcmdfaWQiOiIwOTE4Yzc3My1mZTdhLTRkZmQtYWMwMC05MjE2MWI5NzNhMTciLCJvcmdfcm9sZSI6Im93bmVyIiwicm9sZSI6Im9wZXJhdG9yIiwidXNlcl9pZCI6ImI0MjIxZWQwLWFlNWEtNGFiMi04NzJlLTVjMDcxNzAxYjNiMSJ9fQ.R8UNyHjV1_ZMglbiZAHvlzjJa_ei_w6jwZ4S1n4lhpFoUKxqu4jJMRI_i3U3X_oNnGbJCZYIIXq-0gzf2gqAcPdn9HjwEY9A0K1Gqw4khW9Ues0FRJ1NICT0GwrGpurqzEBggm5v_bLEOwYbcNvM5qPYLxE02zcM7wcR4txct3N-fj8fsNJRcQncYThd_c2KkIQKPezXZZhYqjVNVdhgG8Qq_HhYXZsDx_HcaZmrO-Y-4BrZWCvxazJIEQq-tpItJlCyM6i7Gk9jNCeP9KQSLaHyNFyAL5Fymfel3CAsJ7wOG4QefSnBA52iYjpaiLQI08GJ4eZGf-ocNZCqMXSNvQ",
+      "domain": "vendhub.vercel.app",
+      "path": "/",
+      "expires": 1806565635,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__session_AS_lkkLL",
+      "value": "eyJhbGciOiJSUzI1NiIsImNhdCI6ImNsX0I3ZDRQRDExMUFBQSIsImtpZCI6Imluc18ycUMzZUV3Skl5bUVEY0M1NzZrNHFzbnN0SzMiLCJ0eXAiOiJKV1QifQ.eyJhenAiOiJodHRwczovL3ZlbmRodWIudmVyY2VsLmFwcCIsImV4cCI6MTc3NTAyOTY5NCwiZnZhIjpbMCwtMV0sImlhdCI6MTc3NTAyOTYzNCwiaXNzIjoiaHR0cHM6Ly9hbXVzaW5nLWFsYmFjb3JlLTQ2LmNsZXJrLmFjY291bnRzLmRldiIsImp0aSI6ImQ3NzQ2NDBlZWU3ZDJiZWRjNThiIiwibmJmIjoxNzc1MDI5NjI0LCJwdWJsaWNfbWV0YWRhdGEiOnsib3JnX2lkIjoiMDkxOGM3NzMtZmU3YS00ZGZkLWFjMDAtOTIxNjFiOTczYTE3Iiwib3JnX3JvbGUiOiJvd25lciIsInJvbGUiOiJvcGVyYXRvciIsInVzZXJfaWQiOiJiNDIyMWVkMC1hZTVhLTRhYjItODcyZS01YzA3MTcwMWIzYjEifSwicm9sZSI6ImF1dGhlbnRpY2F0ZWQiLCJzaWQiOiJzZXNzXzNCa09WdDdFOUtZcVhyQzJwbXVPOXU4aDFwayIsInN0cyI6ImFjdGl2ZSIsInN1YiI6InVzZXJfM0FRZ09YOW8ydkRWRHp4R2RrbHI0U3VzZVc1IiwidXNlcl9tZXRhZGF0YSI6eyJvcmdfaWQiOiIwOTE4Yzc3My1mZTdhLTRkZmQtYWMwMC05MjE2MWI5NzNhMTciLCJvcmdfcm9sZSI6Im93bmVyIiwicm9sZSI6Im9wZXJhdG9yIiwidXNlcl9pZCI6ImI0MjIxZWQwLWFlNWEtNGFiMi04NzJlLTVjMDcxNzAxYjNiMSJ9fQ.R8UNyHjV1_ZMglbiZAHvlzjJa_ei_w6jwZ4S1n4lhpFoUKxqu4jJMRI_i3U3X_oNnGbJCZYIIXq-0gzf2gqAcPdn9HjwEY9A0K1Gqw4khW9Ues0FRJ1NICT0GwrGpurqzEBggm5v_bLEOwYbcNvM5qPYLxE02zcM7wcR4txct3N-fj8fsNJRcQncYThd_c2KkIQKPezXZZhYqjVNVdhgG8Qq_HhYXZsDx_HcaZmrO-Y-4BrZWCvxazJIEQq-tpItJlCyM6i7Gk9jNCeP9KQSLaHyNFyAL5Fymfel3CAsJ7wOG4QefSnBA52iYjpaiLQI08GJ4eZGf-ocNZCqMXSNvQ",
+      "domain": "vendhub.vercel.app",
+      "path": "/",
+      "expires": 1806565635,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://vendhub.vercel.app",
+      "localStorage": [
+        {
+          "name": "__clerk_environment",
+          "value": "{\"value\":{\"object\":\"environment\",\"auth_config\":{\"claimed_at\":null,\"id\":\"\",\"object\":\"auth_config\",\"reverification\":false,\"single_session_mode\":true},\"display_config\":{\"object\":\"display_config\",\"after_create_organization_url\":\"https://vendhub.vercel.app\",\"after_join_waitlist_url\":\"https://vendhub.vercel.app\",\"after_leave_organization_url\":\"https://vendhub.vercel.app\",\"after_sign_in_url\":\"https://vendhub.vercel.app\",\"after_sign_out_all_url\":\"https://vendhub.vercel.app/sign-in\",\"after_sign_out_one_url\":\"https://amusing-albacore-46.accounts.dev/sign-in/choose\",\"after_sign_up_url\":\"https://vendhub.vercel.app\",\"after_switch_session_url\":\"https://vendhub.vercel.app\",\"application_name\":\"VendHub\",\"branded\":true,\"captcha_heartbeat\":false,\"captcha_oauth_bypass\":[],\"captcha_provider\":\"turnstile\",\"captcha_public_key_invisible\":\"0x4AAAAAAAFV93qQdS0ycilX\",\"captcha_public_key\":\"0x4AAAAAAAWXJGBD7bONzLBd\",\"captcha_widget_type\":\"smart\",\"clerk_js_version\":\"5\",\"create_organization_url\":\"https://amusing-albacore-46.accounts.dev/create-organization\",\"favicon_image_url\":\"\",\"home_url\":\"https://vendhub.vercel.app/\",\"id\":\"display_config_2qC3eBz77KAaSe13NncldPjEulw\",\"instance_environment_type\":\"development\",\"logo_image_url\":\"\",\"organization_profile_url\":\"https://amusing-albacore-46.accounts.dev/organization\",\"preferred_sign_in_strategy\":\"password\",\"privacy_policy_url\":\"https://vendhubhq.com/privacy\",\"show_devmode_warning\":true,\"sign_in_url\":\"https://vendhub.vercel.app/sign-in\",\"sign_up_url\":\"https://vendhub.vercel.app/sign-up\",\"support_email\":\"\",\"terms_url\":\"https://vendhubhq.com/terms\",\"theme\":{\"buttons\":{\"font_color\":\"#ffffff\",\"font_family\":\"\\\"Source Sans Pro\\\", sans-serif\",\"font_weight\":\"600\"},\"general\":{\"color\":\"#6c47ff\",\"padding\":\"1em\",\"box_shadow\":\"0 2px 8px rgba(0, 0, 0, 0.2)\",\"font_color\":\"#151515\",\"font_family\":\"\\\"Source Sans Pro\\\", sans-serif\",\"border_radius\":\"0.5em\",\"background_color\":\"#ffffff\",\"label_font_weight\":\"600\"},\"accounts\":{\"background_color\":\"#ffffff\"}},\"user_profile_url\":\"https://amusing-albacore-46.accounts.dev/user\",\"waitlist_url\":\"https://amusing-albacore-46.accounts.dev/waitlist\"},\"id\":\"\",\"maintenance_mode\":false,\"client_debug_mode\":false,\"partitioned_cookies\":false,\"organization_settings\":{\"actions\":{\"admin_delete\":true},\"domains\":{\"enabled\":false,\"enrollment_modes\":[],\"default_role\":\"\"},\"enabled\":false,\"max_allowed_memberships\":5},\"user_settings\":{\"actions\":{\"delete_self\":true,\"create_organization\":true,\"create_organizations_limit\":null},\"attributes\":{\"email_address\":{\"enabled\":true,\"required\":true,\"used_for_first_factor\":true,\"first_factors\":[\"email_code\",\"email_link\"],\"used_for_second_factor\":false,\"second_factors\":[],\"verifications\":[\"email_code\"],\"verify_at_sign_up\":true,\"immutable\":false,\"name\":\"email_address\"},\"phone_number\":{\"enabled\":false,\"required\":false,\"used_for_first_factor\":false,\"first_factors\":[],\"used_for_second_factor\":false,\"second_factors\":[],\"verifications\":[],\"verify_at_sign_up\":false,\"immutable\":false,\"name\":\"phone_number\"},\"username\":{\"enabled\":false,\"required\":false,\"used_for_first_factor\":false,\"first_factors\":[],\"used_for_second_factor\":false,\"second_factors\":[],\"verifications\":[],\"verify_at_sign_up\":false,\"immutable\":false,\"name\":\"username\"},\"web3_wallet\":{\"enabled\":false,\"required\":false,\"used_for_first_factor\":false,\"first_factors\":[],\"used_for_second_factor\":false,\"second_factors\":[],\"verifications\":[],\"verify_at_sign_up\":false,\"immutable\":false,\"name\":\"web3_wallet\"},\"first_name\":{\"enabled\":true,\"required\":true,\"used_for_first_factor\":false,\"first_factors\":[],\"used_for_second_factor\":false,\"second_factors\":[],\"verifications\":[],\"verify_at_sign_up\":false,\"immutable\":false,\"name\":\"first_name\"},\"last_name\":{\"enabled\":true,\"required\":true,\"used_for_first_factor\":false,\"first_factors\":[],\"used_for_second_factor\":false,\"second_factors\":[],\"verifications\":[],\"verify_at_sign_up\":false,\"immutable\":false,\"name\":\"last_name\"},\"password\":{\"enabled\":true,\"required\":true,\"used_for_first_factor\":false,\"first_factors\":[],\"used_for_second_factor\":false,\"second_factors\":[],\"verifications\":[],\"verify_at_sign_up\":false,\"immutable\":false,\"name\":\"password\"},\"authenticator_app\":{\"enabled\":false,\"required\":false,\"used_for_first_factor\":false,\"first_factors\":[],\"used_for_second_factor\":false,\"second_factors\":[],\"verifications\":[],\"verify_at_sign_up\":false,\"immutable\":false,\"name\":\"authenticator_app\"},\"ticket\":{\"enabled\":true,\"required\":false,\"used_for_first_factor\":false,\"first_factors\":[],\"used_for_second_factor\":false,\"second_factors\":[],\"verifications\":[],\"verify_at_sign_up\":false,\"immutable\":false,\"name\":\"ticket\"},\"backup_code\":{\"enabled\":false,\"required\":false,\"used_for_first_factor\":false,\"first_factors\":[],\"used_for_second_factor\":false,\"second_factors\":[],\"verifications\":[],\"verify_at_sign_up\":false,\"immutable\":false,\"name\":\"backup_code\"},\"passkey\":{\"enabled\":false,\"required\":false,\"used_for_first_factor\":false,\"first_factors\":[],\"used_for_second_factor\":false,\"second_factors\":[],\"verifications\":[],\"verify_at_sign_up\":false,\"immutable\":false,\"name\":\"passkey\"}},\"passkey_settings\":{\"allow_autofill\":true,\"show_sign_in_button\":true},\"password_settings\":{\"disable_hibp\":false,\"min_length\":8,\"max_length\":72,\"require_special_char\":false,\"require_numbers\":false,\"require_uppercase\":false,\"require_lowercase\":false,\"show_zxcvbn\":false,\"min_zxcvbn_strength\":0,\"enforce_hibp_on_sign_in\":true,\"allowed_special_characters\":\"!\\\"#$%&'()*+,-./:;<=>?@[]^_`{|}~\"},\"saml\":{\"enabled\":false},\"sign_in\":{\"second_factor\":{\"required\":false}},\"sign_up\":{\"captcha_enabled\":true,\"captcha_widget_type\":\"smart\",\"custom_action_required\":false,\"progressive\":true,\"mode\":\"restricted\",\"legal_consent_enabled\":true,\"mfa\":{\"required\":false}},\"social\":{\"oauth_google\":{\"enabled\":true,\"required\":false,\"authenticatable\":true,\"block_email_subaddresses\":true,\"strategy\":\"oauth_google\",\"not_selectable\":false,\"deprecated\":false,\"name\":\"Google\",\"logo_url\":\"https://img.clerk.com/static/google.png\"}}},\"commerce_settings\":{\"billing\":{\"stripe_publishable_key\":null,\"organization\":{\"enabled\":false,\"has_paid_plans\":false},\"user\":{\"enabled\":false,\"has_paid_plans\":false}}},\"api_keys_settings\":{\"user_api_keys_enabled\":false,\"orgs_api_keys_enabled\":false},\"protect_config\":{\"object\":\"protect_config\",\"id\":\"\"}},\"exp\":1775116034262}"
+        },
+        {
+          "name": "intercom.intercom-state-arysd9vj",
+          "value": "{\"app\":{\"openConfig\":{\"unifiedStyling\":true,\"spaces\":[],\"userHasReceivedChecklists\":false,\"userHasLiveNewsfeed\":false,\"userHasTickets\":false},\"selfServeSuggestionsMatch\":false,\"features\":{\"anonymousInboundMessages\":false,\"googleAnalytics\":false,\"inboundMessages\":false,\"googleAnalytics4Integration\":false},\"isDeveloperWorkspace\":false},\"launcher\":{\"isLauncherEnabled\":false},\"launcherDiscoveryMode\":{\"hasDiscoveredLauncher\":false},\"launcherSettings\":{\"isLoading\":true},\"user\":{},\"message\":{},\"conversations\":{\"byId\":{}},\"openOnBoot\":{\"type\":null,\"metadata\":{},\"lastOpenAtTimestamp\":1773060226045},\"operator\":{\"lastComposerEvent\":0},\"router\":{\"isInitialized\":false,\"navigationQueue\":[]}}"
+        },
+        {
+          "name": "last_user_sync",
+          "value": "1773060220188"
+        }
+      ]
+    },
+    {
+      "origin": "https://vercel.live",
+      "localStorage": [
+        {
+          "name": "vercel-toolbar-experiment-uuid-https://vendhub.vercel.app",
+          "value": "\"kyBNo-2BP05TWwpDM1gij\""
+        },
+        {
+          "name": "vid-https://vendhub.vercel.app",
+          "value": "\"17730602143810.002343601372077009\""
+        }
+      ]
+    }
+  ]
+}
